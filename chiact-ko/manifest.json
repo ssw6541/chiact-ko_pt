@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "치액트 한국어 패치",
+  "version": "0.1.0",
+  "description": "chiact.net의 시스템 인터페이스를 한국어로 표시하는 비공식 확장 프로그램입니다.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chiact.net/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["locales/ko.json"],
+      "matches": ["https://chiact.net/*"]
+    }
+  ]
+}
